@@ -1,5 +1,11 @@
 # `rules_hugo`
 
+> [!NOTE]
+> **rules_hugo is now maintained at [Vertexwahn/rules_hugo](https://github.com/Vertexwahn/rules_hugo).**
+> Development no longer happens in [stackb/rules_hugo](https://github.com/stackb/rules_hugo).
+> Official releases in the [Bazel Central Registry](https://registry.bazel.build/modules/rules_hugo) come from Vertexwahn/rules_hugo.
+> Please open issues and pull requests there.
+
 [![Build Status](https://api.cirrus-ci.com/github/stackb/rules_hugo.svg)](https://cirrus-ci.com/github/stackb/rules_hugo)
 
 
